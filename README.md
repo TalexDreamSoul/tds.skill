@@ -1,59 +1,37 @@
 # tds.skill
 
-TalexDreamSoul 的全局 Agent Skill 与路由中枢。TDS 先判断任务目标、平台、动作和风险，再把任务路由到一个最小的领域 Skill；原则是先跑通真实主流程、风险进入待办、里程碑形成可回滚提交、完整整合并验证主线、少用技术、少说废话。
+TalexDreamSoul 的个人协作内核与 Skill 路由中枢（`v2.0.0`）。
 
-`SKILL.md` 只留通用约束：沟通语气、拍板盲选对质、工程与验证底线、资源安全与磁盘防爆（<15GB 警示与清理防爆机制、<5GB 极度受限与即用即清全生命周期回收）、Skill 路由表和触发条件、雇主/客户项目交付、长任务分批提交与图解、仓库级收敛与安全清理、管理系统默认形态、内容与视觉底线，以及部署和运维入口。详细的 UI、Logo、macOS 和发布流程由对应专项 Skill 负责，TDS 只做发现、路由和通用不变量，避免规则重复漂移。
+核心原则：**模型本身已具备的能力绝不靠长篇规章反复教导**。[`SKILL.md`](SKILL.md) 保持极轻（约 6 KB），只放三样东西：
 
-## 参考
+1. **动手前四自问**：区分「探索赛马（零摩擦多路并行）」与「生产交接（单线闭环与 Bus Factor）」、拉齐物理实测边界、多视角开工前自砍加法、默认直接推进仅对不可逆/硬冲突亮牌对质。
+2. **模型猜不到的硬雷区**：授权边界、防 AI 假绿灯测试红线、飞书 CLI profile 隔离、磁盘 `<10% / 15GB` 防爆与 `-x` 约束、管理系统默认形态、Slidev 默认载体。
+3. **按需路由表**：具体专项规范与工具语法全部下沉到 `references/` 或对应外部 Skill，不污染默认上下文。
 
-按需读取：
+## 参考（按需读取）
 
-- [`references/employer-project-delivery.md`](references/employer-project-delivery.md)：雇主与商业项目的目标定义、最小真实闭环、风险待办、提醒时机和可直接转发的向上汇报话术。
-- [`references/testing-safety-net.md`](references/testing-safety-net.md)：测试体系四维统一抽象、四象限有效用例覆盖、防膨胀故障棘轮、密封闭环与防闪烁铁律、PBT/变异测试/确定性仿真按模块精准降级分流，以及 AI 出卷分权和诚实验证规范。
-- [`references/chinese-tech-writing.md`](references/chinese-tech-writing.md)：中文技术文档的句子、语气、结构、排版与数字规则，产品手册目录和文件名约定，14 条 AI 腔清单，以及 `autocorrect` 自检流程。整理自 [leter/zh-tech-writing](https://github.com/leter/zh-tech-writing)（MIT）。
-- [Answer Me with HTML Plus](references/answer-me-with-html-plus.md)：随仓库内置 Answer Me with HTML `v0.6.4` 渲染器，整合 Tuffer 多图报告约定，强调**多时序图、多架构图、多各种图与少字**；使用 Node.js 20+ 即可生成简约卡片报告、交互分步 `steps` 图解和 `scenarios` 场景切换对比。
-- [`references/obsidian-keynote-deck.md`](references/obsidian-keynote-deck.md)：黑曜石发布会风演示稿与暗黑发光线稿规范，**做 PPT / 演示稿限定使用 Slidev**，随仓库附带样式、Vue 组件模板、SVG 线稿样例和可点击 16:9 PDF 导出脚本。
-- [`references/open-source-contribution.md`](references/open-source-contribution.md)：贡献协议与 AI 条款门禁、Issue 去重调查、最小 PR 范围、三轮独立审查、Review Bot 评论处理、诚实验证、公开 PR 核验与完成通知边界。
-- [`references/cloudflare-deploy.md`](references/cloudflare-deploy.md)：Workers Static Assets 配置模板、部署顺序与完成标准、命名约定和操作边界。
-- [`references/macos-performance.md`](references/macos-performance.md)：只读诊断基线、僵尸与子进程泄漏的安全回收顺序、NetBird 日志风暴与稳定版更新校验。
-- [`references/executive-critique.md`](references/executive-critique.md)：锐评视角名册、每个视角的理论映射与质问句、主题维度和好坏样例。
-
-## 锐评
-
-低频里程碑要求：只在一条主线完成、方向被证实或推翻、或会话明显收尾时追加；轮换使用真实高管或企业家的判断方式，只针对本次会话材料，必须落到方向层面并给出可推翻条件。
+- [`references/employer-project-delivery.md`](references/employer-project-delivery.md)：雇主与商业项目的最小真实闭环、Bus Factor 交接存活、风险待办、分批提交与向上汇报。
+- [`references/testing-safety-net.md`](references/testing-safety-net.md)：防 AI 弱化断言、四层验证诚实边界（物理真机不可冒充）、密封防闪烁铁律与深水测试精准分流。
+- [`references/repo-convergence.md`](references/repo-convergence.md)：仓库级完整收敛、脏 worktree 保全、清理授权边界与长任务 16:9 前后图解。
+- [`references/executive-critique.md`](references/executive-critique.md)：动手前五视角隐式自检（技术/架构/业务/雷军/乔布斯）与阶段末低频锐评规范。
+- [`references/answer-me-with-html-plus.md`](references/answer-me-with-html-plus.md)：按需可选的 Answer Me with HTML `v0.6.4` 多图渲染器（窄场景用于时序/分步故事化图解；密集工程大表改写原生极简 HTML）。
+- [`references/obsidian-keynote-deck.md`](references/obsidian-keynote-deck.md)：黑曜石发布会风演示稿与暗黑发光线稿规范（默认限定 Slidev，附 16:9 PDF 导出脚本）。
+- [`references/chinese-tech-writing.md`](references/chinese-tech-writing.md)：中文技术文档结构、排版与 14 条 AI 腔自检（整理自 [leter/zh-tech-writing](https://github.com/leter/zh-tech-writing)，MIT）。
+- [`references/open-source-contribution.md`](references/open-source-contribution.md)：贡献协议与 AI 条款门禁、最小 PR 范围与三轮独立审查。
+- [`references/cloudflare-deploy.md`](references/cloudflare-deploy.md)：Workers Static Assets 配置与部署闭环。
+- [`references/macos-performance.md`](references/macos-performance.md)：只读诊断基线、磁盘防爆清理、`-x` 防挂起与进程回收顺序。
 
 ## 内置分发（Touch Pie 与 Tuffer）
 
-`@talex-touch/touch-pie` 与 Tuffer（`dsh-tuffer`）均内置该 Skill，安装或更新后即可直接使用：
-
-```bash
-npm install -g @talex-touch/touch-pie@latest
-touch-pie
-```
-
-内置副本由发版时同步，不要单独修改。
+`@talex-touch/touch-pie` 与 Tuffer（`dsh-tuffer`）均内置该 Skill，内置副本由发版时同步，不要单独修改。
 
 ## 安装与复用
 
-未使用 Touch Pie 时，克隆到 Pi 的 Skill 目录：
-
 ```bash
 git clone https://github.com/TalexDreamSoul/tds.skill ~/.pi/agent/skills/tds.skill
-```
-
-本仓库是唯一真源。Claude Code、Codex 和 OMP 用符号链接指向同一份克隆，避免出现会各自漂移的副本：
-
-```bash
 ln -s ~/.pi/agent/skills/tds.skill ~/.claude/skills/tds-skill
 ln -s ~/.pi/agent/skills/tds.skill ~/.codex/skills/tds-skill
 ln -s ~/.claude/skills/tds-skill ~/.omp/agent/skills/tds-skill
-```
-
-## 更新
-
-```bash
-cd ~/.pi/agent/skills/tds.skill
-git pull --ff-only
 ```
 
 License: MIT
