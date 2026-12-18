@@ -10,6 +10,7 @@ TalexDreamSoul 的个人协作内核与 Skill 路由中枢（`v2.0.0`）。
 
 ## 参考（按需读取）
 
+- [`references/web-report.md`](references/web-report.md) 提供网页报告与总结页规范，附[离线单页模板](assets/web-report/index.html)、交互图表和发布检查清单。
 - [`references/employer-project-delivery.md`](references/employer-project-delivery.md)：雇主与商业项目的最小真实闭环、Bus Factor 交接存活、风险待办、分批提交与向上汇报。
 - [`references/testing-safety-net.md`](references/testing-safety-net.md)：防 AI 弱化断言、四层验证诚实边界（物理真机不可冒充）、密封防闪烁铁律与深水测试精准分流。
 - [`references/repo-convergence.md`](references/repo-convergence.md)：仓库级完整收敛、脏 worktree 保全、清理授权边界与长任务 16:9 前后图解。
