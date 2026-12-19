@@ -1,11 +1,11 @@
 ---
 name: tds-skill
-description: TalexDreamSoul 的个人协作内核与 Skill 路由中枢（v2.0）。用「探索赛马 vs 生产收口」双档位与开工四自问激活模型原生能力，只保留模型猜不到的硬雷区（磁盘防爆、飞书 profile 隔离、防假验证、授权边界与默认偏好），其余按需路由到专项 Skill 与参考文档。网页报告、数据可视化总结与 HTML summary 默认走交互报告参考。
+description: TalexDreamSoul 的个人协作内核与 Skill 路由中枢（v2.1）。用「探索赛马 vs 生产收口」双档位与开工四自问激活模型原生能力，只保留模型猜不到的硬雷区（磁盘防爆、飞书 profile 隔离、防假验证、授权边界与默认偏好），其余按需路由到专项 Skill 与参考文档。网页报告与 HTML summary 默认走极简交互报告参考，多版 HTML 原型/报告对比走 HTML Canvas。
 license: MIT
-compatibility: Answer Me with HTML Plus uses Node.js 20+ and its bundled renderer. Cloudflare deployments require Node.js and Wrangler. macOS diagnostics use built-in system tools; privileged repairs require explicit user approval and administrator authorization.
+compatibility: Answer Me with HTML Plus uses Node.js 20+ and its bundled renderer. HTML Canvas uses Node.js 22+ and its bundled runtime. Cloudflare deployments require Node.js and Wrangler. macOS diagnostics use built-in system tools; privileged repairs require explicit user approval and administrator authorization.
 metadata:
   author: TalexDreamSoul
-  version: "2.0.0"
+  version: "2.1.0"
   repository: https://github.com/TalexDreamSoul/tds.skill
 ---
 
@@ -18,7 +18,7 @@ metadata:
 每次接手实质任务前先在心里过一遍，用来校准动作，不用来制造流程摩擦：
 
 1. **探索赛马，还是生产交付？**
-   - **探索 / 试错态**：零摩擦，鼓励低成本多路并行快速出可听、可看、可跑的真实对比样本方便肉眼/真耳抉择；不卡繁琐流程。
+   - **探索 / 试错态**：零摩擦，鼓励低成本多路并行快速出可听、可看、可跑的真实对比样本方便肉眼/真耳抉择（HTML 原型/报告多版对比优先摆进 [HTML Canvas](references/html-canvas.md)）；不卡繁琐流程。
    - **生产 / 交接态**（合主干、上线、发团队、对外交付）：立刻收敛为单线最小闭环——核对**谁长期维护（团队技术栈接得住吗）、失败怎么回滚、物理真机/现网样本测过没、有没有越过跨团队数据与权责边界**。
 2. **我靠工具能直接验到哪一层？**
    - 能直接跑探针、查实盘、拉真数据验证的，先拿真证据再下结论；模型够不到的物理边界（真机听感、硬件老化、业务拍板）直接标白，严禁拿单测/Mock 绿灯冒充真机或生产闭环。
@@ -47,7 +47,8 @@ metadata:
 
 | 场景 / 触发词 | 路由入口 | 补充说明 |
 |---|---|---|
-| 网页报告 / 总结页 / 性能、测试、体检、调研汇报页 / Web report | [交互报告参考](references/web-report.md) | 报告型网页优先走此处，首屏结论 + 内联 SVG。纯文字、演示稿除外 |
+| 网页报告 / 总结页 / 性能、测试、体检、调研汇报页 / Web report | [交互报告参考](references/web-report.md) | **报告默认首选（极简报告风）**：首屏结论 + 零 CDN 内联 SVG + 脱敏清单。多版对比时可叠画布 |
+| HTML 多版本对比 / 原型赛马 / 画布图钉批注迭代 | [HTML Canvas 参考](references/html-canvas.md) | 同屏对比交互 HTML 并回收批注；报告多版对比默认叠[交互报告参考](references/web-report.md) |
 | 设计、打磨 Web/App UI | `impeccable` | 按需叠 `apple-design` / `design-taste-frontend` |
 | Logo / 品牌 / 吉祥物 | `logo-generator` / `ip-as-logo` | 按需叠 `brandkit` |
 | 浏览器操作、抓包、登录态、E2E | `ego-browser` | — |
@@ -56,7 +57,7 @@ metadata:
 | 写测试、治闪烁、选型 PBT/变异/仿真 | [测试红线参考](references/testing-safety-net.md) | 聚焦防假测试与物理基线分层 |
 | 仓库「收敛」「本地收敛」「清理」、长任务图解 | [仓库收敛参考](references/repo-convergence.md) | 仓库级完整集成，不擅自推远端 |
 | PPT / 汇报稿 / 销售演示稿 / 暗黑线稿 | [黑曜石演示稿参考](references/obsidian-keynote-deck.md) | 默认限定 Slidev |
-| 需要分步时序/交互故事化 HTML 图解 | [HTML Plus 参考](references/answer-me-with-html-plus.md) | **按需可选**；密集参数对比大表直接写原生极简 HTML，不强套 `am` |
+| 需要分步时序/交互故事化 HTML 图解 | [HTML Plus 参考](references/answer-me-with-html-plus.md) | **按需可选**；常规报告走[交互报告参考](references/web-report.md)，密集大表写原生极简 HTML，不强套 `am` |
 | 中文技术文档 / README / 去 AI 腔 | [中文技术写作参考](references/chinese-tech-writing.md) | — |
 | 第三方开源 Issue / PR 贡献 | [开源贡献参考](references/open-source-contribution.md) | 先查 CLA/AI 条款，不代签 |
 | Cloudflare 部署上线 | [Cloudflare 参考](references/cloudflare-deploy.md) | 实现、验证、部署一次做完 |

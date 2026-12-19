@@ -1,6 +1,6 @@
 # tds.skill
 
-TalexDreamSoul 的个人协作内核与 Skill 路由中枢（`v2.0.0`）。
+TalexDreamSoul 的个人协作内核与 Skill 路由中枢（`v2.1.0`）。
 
 核心原则：**模型本身已具备的能力绝不靠长篇规章反复教导**。[`SKILL.md`](SKILL.md) 保持极轻（约 6 KB），只放三样东西：
 
@@ -10,12 +10,13 @@ TalexDreamSoul 的个人协作内核与 Skill 路由中枢（`v2.0.0`）。
 
 ## 参考（按需读取）
 
-- [`references/web-report.md`](references/web-report.md) 提供网页报告与总结页规范，附[离线单页模板](assets/web-report/index.html)、交互图表和发布检查清单。
+- [`references/web-report.md`](references/web-report.md)：极简交互网页报告与总结页规范（报告默认首选），附[离线单页模板](assets/web-report/index.html)、内联 SVG 图表和脱敏发布清单。
+- [`references/html-canvas.md`](references/html-canvas.md)：多版本 HTML 原型/报告同屏画布对比、演进连线与图钉批注闭环（内置 [tt-a1i/html-canvas](https://github.com/tt-a1i/html-canvas) 零依赖运行时，MIT）。
 - [`references/employer-project-delivery.md`](references/employer-project-delivery.md)：雇主与商业项目的最小真实闭环、Bus Factor 交接存活、风险待办、分批提交与向上汇报。
 - [`references/testing-safety-net.md`](references/testing-safety-net.md)：防 AI 弱化断言、四层验证诚实边界（物理真机不可冒充）、密封防闪烁铁律与深水测试精准分流。
 - [`references/repo-convergence.md`](references/repo-convergence.md)：仓库级完整收敛、脏 worktree 保全、清理授权边界与长任务 16:9 前后图解。
 - [`references/executive-critique.md`](references/executive-critique.md)：动手前五视角隐式自检（技术/架构/业务/雷军/乔布斯）与阶段末低频锐评规范。
-- [`references/answer-me-with-html-plus.md`](references/answer-me-with-html-plus.md)：按需可选的 Answer Me with HTML `v0.6.4` 多图渲染器（窄场景用于时序/分步故事化图解；密集工程大表改写原生极简 HTML）。
+- [`references/answer-me-with-html-plus.md`](references/answer-me-with-html-plus.md)：按需可选的 Answer Me with HTML `v0.6.4` 多图渲染器（窄场景用于时序/分步故事化图解；常规报告走极简报告风，密集工程大表写原生极简 HTML）。
 - [`references/obsidian-keynote-deck.md`](references/obsidian-keynote-deck.md)：黑曜石发布会风演示稿与暗黑发光线稿规范（默认限定 Slidev，附 16:9 PDF 导出脚本）。
 - [`references/chinese-tech-writing.md`](references/chinese-tech-writing.md)：中文技术文档结构、排版与 14 条 AI 腔自检（整理自 [leter/zh-tech-writing](https://github.com/leter/zh-tech-writing)，MIT）。
 - [`references/open-source-contribution.md`](references/open-source-contribution.md)：贡献协议与 AI 条款门禁、最小 PR 范围与三轮独立审查。
