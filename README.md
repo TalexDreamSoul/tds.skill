@@ -1,6 +1,6 @@
 # tds.skill
 
-TalexDreamSoul 的个人协作内核与 Skill 路由中枢（`v2.1.0`）。
+TalexDreamSoul 的个人协作内核与 Skill 路由中枢（`v2.2.0`）。
 
 核心原则：**模型本身已具备的能力绝不靠长篇规章反复教导**。[`SKILL.md`](SKILL.md) 保持极轻（约 6 KB），只放三样东西：
 
@@ -10,7 +10,8 @@ TalexDreamSoul 的个人协作内核与 Skill 路由中枢（`v2.1.0`）。
 
 ## 参考（按需读取）
 
-- [`references/web-report.md`](references/web-report.md)：极简交互网页报告与总结页规范（报告默认首选），附[离线单页模板](assets/web-report/index.html)、内联 SVG 图表和脱敏发布清单。
+- [`references/web-report.md`](references/web-report.md)：极简交互网页报告与总结页规范（报告默认首选），含两类形态选型、[定量图表模板](assets/web-report/index.html)、内联 SVG 图表、脱敏发布清单与零依赖无头 Chrome CDP 验收脚本（[`scripts/verify-web-report.mjs`](scripts/verify-web-report.mjs)）。
+- [`references/web-report-editorial.md`](references/web-report-editorial.md)：瑞士编辑极简审计与路线图报告规范（明暗双主题、零投影 `1px` 网格、域对标评分矩阵、多维筛选、三视图切换与详情抽屉），附[离线单文件模板](assets/web-report/editorial.html)。
 - [`references/html-canvas.md`](references/html-canvas.md)：多版本 HTML 原型/报告同屏画布对比、演进连线与图钉批注闭环（内置 [tt-a1i/html-canvas](https://github.com/tt-a1i/html-canvas) 零依赖运行时，MIT）。
 - [`references/employer-project-delivery.md`](references/employer-project-delivery.md)：雇主与商业项目的最小真实闭环、Bus Factor 交接存活、风险待办、分批提交与向上汇报。
 - [`references/testing-safety-net.md`](references/testing-safety-net.md)：防 AI 弱化断言、四层验证诚实边界（物理真机不可冒充）、密封防闪烁铁律与深水测试精准分流。

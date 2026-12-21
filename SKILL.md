@@ -1,11 +1,11 @@
 ---
 name: tds-skill
-description: TalexDreamSoul 的个人协作内核与 Skill 路由中枢（v2.1）。用「探索赛马 vs 生产收口」双档位与开工四自问激活模型原生能力，只保留模型猜不到的硬雷区（磁盘防爆、飞书 profile 隔离、防假验证、授权边界与默认偏好），其余按需路由到专项 Skill 与参考文档。网页报告与 HTML summary 默认走极简交互报告参考，多版 HTML 原型/报告对比走 HTML Canvas。
+description: TalexDreamSoul 的个人协作内核与 Skill 路由中枢（v2.2）。用「探索赛马 vs 生产收口」双档位与开工四自问激活模型原生能力，只保留模型猜不到的硬雷区（磁盘防爆、飞书 profile 隔离、防假验证、授权边界与默认偏好），其余按需路由到专项 Skill 与参考文档。网页报告按场景分流定量图表模板与瑞士编辑极简审计/路线图模板，多版对比走 HTML Canvas。
 license: MIT
-compatibility: Answer Me with HTML Plus uses Node.js 20+ and its bundled renderer. HTML Canvas uses Node.js 22+ and its bundled runtime. Cloudflare deployments require Node.js and Wrangler. macOS diagnostics use built-in system tools; privileged repairs require explicit user approval and administrator authorization.
+compatibility: Answer Me with HTML Plus uses Node.js 20+ and its bundled renderer. HTML Canvas and the web-report CDP verifier use Node.js 22+ (the verifier also uses local Chrome/Chromium). Cloudflare deployments require Node.js and Wrangler. macOS diagnostics use built-in system tools; privileged repairs require explicit user approval and administrator authorization.
 metadata:
   author: TalexDreamSoul
-  version: "2.1.0"
+  version: "2.2.0"
   repository: https://github.com/TalexDreamSoul/tds.skill
 ---
 
@@ -47,7 +47,7 @@ metadata:
 
 | 场景 / 触发词 | 路由入口 | 补充说明 |
 |---|---|---|
-| 网页报告 / 总结页 / 性能、测试、体检、调研汇报页 / Web report | [交互报告参考](references/web-report.md) | **报告默认首选（极简报告风）**：首屏结论 + 零 CDN 内联 SVG + 脱敏清单。多版对比时可叠画布 |
+| 网页报告 / 总结页 / 性能、测试、体检、架构审计与路线图报告 / Web report | [交互报告参考](references/web-report.md) · [瑞士编辑极简报告](references/web-report-editorial.md) | **报告默认首选**：定量图表走 `index.html`，多域架构审计/大列表索引/路线图走 `editorial.html`（明暗双主题 + 零外联 + CDP 截屏验收） |
 | HTML 多版本对比 / 原型赛马 / 画布图钉批注迭代 | [HTML Canvas 参考](references/html-canvas.md) | 同屏对比交互 HTML 并回收批注；报告多版对比默认叠[交互报告参考](references/web-report.md) |
 | 设计、打磨 Web/App UI | `impeccable` | 按需叠 `apple-design` / `design-taste-frontend` |
 | Logo / 品牌 / 吉祥物 | `logo-generator` / `ip-as-logo` | 按需叠 `brandkit` |
