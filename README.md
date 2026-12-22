@@ -1,11 +1,11 @@
 # tds.skill
 
-TalexDreamSoul 的个人协作内核与 Skill 路由中枢（`v2.2.0`）。
+TalexDreamSoul 的个人协作内核与 Skill 路由中枢（`v2.3.0`）。
 
 核心原则：**模型本身已具备的能力绝不靠长篇规章反复教导**。[`SKILL.md`](SKILL.md) 保持极轻（约 6 KB），只放三样东西：
 
 1. **动手前四自问**：区分「探索赛马（零摩擦多路并行）」与「生产交接（单线闭环与 Bus Factor）」、拉齐物理实测边界、多视角开工前自砍加法、默认直接推进仅对不可逆/硬冲突亮牌对质。
-2. **模型猜不到的硬雷区**：授权边界、防 AI 假绿灯测试红线、飞书 CLI profile 隔离、磁盘 `<10% / 15GB` 防爆与 `-x` 约束、管理系统默认形态、Slidev 默认载体。
+2. **模型猜不到的硬雷区**：授权边界、凭据不回显与云台/桌面工具自主推进（`tds-secret` / `ego-browser` / `agent-desktop`）、防 AI 假绿灯测试红线、飞书 CLI profile 隔离、磁盘 `<10% / 15GB` 防爆与 `-x` 约束、管理系统默认形态、Slidev 默认载体。
 3. **按需路由表**：具体专项规范与工具语法全部下沉到 `references/` 或对应外部 Skill，不污染默认上下文。
 
 ## 参考（按需读取）
@@ -22,6 +22,7 @@ TalexDreamSoul 的个人协作内核与 Skill 路由中枢（`v2.2.0`）。
 - [`references/chinese-tech-writing.md`](references/chinese-tech-writing.md)：中文技术文档结构、排版与 14 条 AI 腔自检（整理自 [leter/zh-tech-writing](https://github.com/leter/zh-tech-writing)，MIT）。
 - [`references/open-source-contribution.md`](references/open-source-contribution.md)：贡献协议与 AI 条款门禁、最小 PR 范围与三轮独立审查。
 - [`references/cloudflare-deploy.md`](references/cloudflare-deploy.md)：Workers Static Assets 配置与部署闭环。
+- [`references/secret-vault.md`](references/secret-vault.md)：零订阅全局凭据库规范（`gopass + age` 封装 [`scripts/tds-secret`](scripts/tds-secret)），支持 `ls/has/exec` 无明文环境变量注入与命名空间约定。
 - [`references/macos-performance.md`](references/macos-performance.md)：只读诊断基线、磁盘防爆清理、`-x` 防挂起与进程回收顺序。
 
 ## 内置分发（Touch Pie 与 Tuffer）
